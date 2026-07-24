@@ -30,7 +30,6 @@ def vakitleri_getir():
         return
 
     # Türkçe karakterleri API için İngilizce küçük harfe dönüştürüyoruz
-    # Sol taraf (13 karakter) <-> Sağ taraf (13 karakter)
     char_map = str.maketrans("çğıöşüÇĞİIÖŞÜ", "cgiosucgiiosu")
     sehir_api = sehir_secilen.translate(char_map).lower()
 
